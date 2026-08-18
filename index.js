@@ -18,6 +18,8 @@ prevEle.addEventListener("click",()=>{
 })
 updateimg()
 
+// update img
+
 function updateimg(){
     if(count > allImg.length){
         count = 1;
